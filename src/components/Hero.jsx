@@ -1,7 +1,7 @@
 import { site, hero, ledger } from "../data/site.js";
 
-const FIRST_DELAY = 450; // ms before the first ledger entry is posted
-const STEP = 260; // ms between entries
+const FIRST_DELAY = 450;
+const STEP = 260;
 
 export default function Hero() {
   const rows = Math.max(ledger.debit.items.length, ledger.credit.items.length);

@@ -1,5 +1,5 @@
 import Section from "./Section.jsx";
-import { services, site } from "../data/site.js";
+import { services } from "../data/site.js";
 
 export default function Services({ onSelect }) {
   return (
